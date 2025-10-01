@@ -1,42 +1,44 @@
+/* Aurora Labs – minimal Grid/Flex layout */
 :root {
-    --bg: black; 
-    --surface: black; 
-    --text: whitesmoke;
-    --primary: gold;
+  --bg: black;
+  --surface: black;
+  --text: whitesmoke;
+  --muted: gainsboro;
+  --primary: gold;
 }
 
-* { box-sizing: border-box;}
-html, body { height: 100%;}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
 body {
-    margin: 0;
-    color: var(--text);
-    background: var(--bg);
-    font: 400 16px/1.6 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased; 
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font: 400 16px/1.6 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 .skip-link {
-    position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;
+  position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;
 }
 .skip-link:focus { position: static; width: auto; height: auto; padding: .5rem 1rem; background: var(--primary); color: black; }
 
-/*Start coding the Header */
+/* Start coding the Header*/
 .site-header {
-    position: sticky; top: 0; z-index: 50;
-    display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem;
-    padding: .75rem 1rem; background: rgba(0,0,0,.9);
-    border-bottom: 1px solid rgba(255,255,255,.06);
-    }
+  position: sticky; top: 0; z-index: 50;
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem;
+  padding: .75rem 1rem; background: rgba(0,0,0,.9);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
 
-    .brand {display: flex; align-items: center; gap: .75rem; }
-    .logo { width: 42px; height: 42px; display: grid; place-items: center; background: var(--primary); border-radius: 8px; }
-    .glyph { width: 18px; height: 18px; border-radius: 50%; background: black; display: inline-block; }
-    .brand-text { display: grid;}
-    .brand-name { font-weight: 800; letter-spacing: .2px; }
-    .brand-tag { font-size: .85rem; color: var(--muted);}
+.brand { display: flex; align-items: center; gap: .75rem; }
+.logo { width: 42px; height: 42px; display: grid; place-items: center; background: var(--primary); border-radius: 8px; }
+.glyph { width: 18px; height: 18px; border-radius: 50%; background: black; display: inline-block; }
+.brand-text { display: grid; }
+.brand-name { font-weight: 800; letter-spacing: .2px; }
+.brand-tag { font-size: .85rem; color: var(--muted); }
 
-    .nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: .25rem; }
+.nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: .25rem; }
 .nav-toggle-bar { display: block; width: 26px; height: 2px; background: var(--text); margin: 5px 0; transition: transform .2s ease; }
 
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; align-items: center; }
@@ -48,11 +50,11 @@ body {
 .btn-outline { border: 1px solid black; color: var(--text); }
 .btn-pill { border-radius: 999px; }
 
-/* Main Layout*/
-.site-main { display: grid gap  3rem;}
+/* Main layout */
+.site-main { display: grid; gap: 3rem; }
 
-.section { padding: 3rem 1 rem;}
-.section-title { font: 800 1.75rem/1.2 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0 0 1.25rem; };
+.section { padding: 3rem 1rem; }
+.section-title { font: 800 1.75rem/1.2 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0 0 1.25rem; }
 .lead { color: var(--muted); font-size: 1.125rem; }
 .accent { color: var(--primary); }
 
@@ -62,12 +64,12 @@ body {
 .hero h1 { font: 800 2.25rem/1.1 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; letter-spacing: .2px; margin: 0; }
 .hero-cta { display: flex; gap: .75rem; justify-content: center; margin-top: .5rem; }
 
-/* Features gird */
-.feature-grid { --cols: 4; display: grid; grid-template-columns: repeat(var(--cols) minmax(0,1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto; }
+/* Features grid */
+.feature-grid { --cols: 4; display: grid; grid-template-columns: repeat(var(--cols), minmax(0,1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto; }
 .card { background: var(--surface); border: 1px solid black; padding: 1.25rem; border-radius: 12px; }
 .card-title { margin: 0 0 .5rem; font-weight: 700; }
-.card-link  { color: var(--primary); text-decoration: none; font-weight: 600; }
-.card-link:hover {text-decoration: underline; }
+.card-link { color: var(--primary); text-decoration: none; font-weight: 600; }
+.card-link:hover { text-decoration: underline; }
 
 /* Services */
 .services-list { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto; list-style: none; padding: 0; }
@@ -90,3 +92,26 @@ body {
 /* Footer */
 .site-footer { padding: 2rem 1rem; color: var(--muted); text-align: center; border-top: 1px solid black; }
 .site-footer a { color: var(--primary); }
+
+/* Responsive media queries */
+@media (max-width: 1024px) {
+  .feature-grid { --cols: 3; }
+  .services-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .about-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .site-header { grid-template-columns: auto auto; }
+  .nav-toggle { display: inline-block; }
+  .site-nav { display: none; grid-column: 1 / -1; }
+  .site-nav.open { display: block; }
+  .site-nav ul { flex-direction: column; align-items: stretch; padding: .5rem 0; }
+  .hero h1 { font-size: 2.25rem; }
+  .feature-grid { --cols: 1; }
+  .services-list { grid-template-columns: 1fr; }
+}
+
+/* Small UX helpers */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+
+
