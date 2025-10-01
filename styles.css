@@ -21,5 +21,29 @@ body {
 }
 .skip-link:focus { position: static; width: auto; height: auto; padding: .5rem 1rem; background: var(--primary); color: black; }
 
+/*Start coding the Header */
+.site-header {
+    position: sticky; top: 0; z-index: 50;
+    display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem;
+    padding: .75rem 1rem; background: rgba(0,0,0,.9);
+    border-bottom: 1px solid rgba(255,255,255,.06);
+    }
 
+    .brand {display: flex; align-items: center; gap: .75rem; }
+    .logo { width: 42px; height: 42px; display: grid; place-items: center; background: var(--primary); border-radius: 8px; }
+    .glyph { width: 18px; height: 18px; border-radius: 50%; background: black; display: inline-block; }
+    .brand-text { display: grid;}
+    .brand-name { font-weight: 800; letter-spacing: .2px; }
+    .brand-tag { font-size: .85rem; color: var(--muted);}
 
+    .nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: .25rem; }
+.nav-toggle-bar { display: block; width: 26px; height: 2px; background: var(--text); margin: 5px 0; transition: transform .2s ease; }
+
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; align-items: center; }
+.site-nav a { color: var(--text); text-decoration: none; padding: .5rem .75rem; border-radius: 8px; }
+.site-nav a:hover { background: rgba(255,255,255,.06); }
+
+.btn { display: inline-block; text-decoration: none; border-radius: 8px; padding: .6rem .9rem; }
+.btn-primary { background: var(--primary); color: black; font-weight: 700; }
+.btn-outline { border: 1px solid black; color: var(--text); }
+.btn-pill { border-radius: 999px; }
