@@ -23,7 +23,7 @@ body {
 }
 .skip-link:focus { position: static; width: auto; height: auto; padding: .5rem 1rem; background: var(--primary); color: black; }
 
-/* Start coding the Header*/
+/* Code the Header*/
 .site-header {
   position: sticky; top: 0; z-index: 50;
   display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem;
