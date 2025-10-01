@@ -47,3 +47,46 @@ body {
 .btn-primary { background: var(--primary); color: black; font-weight: 700; }
 .btn-outline { border: 1px solid black; color: var(--text); }
 .btn-pill { border-radius: 999px; }
+
+/* Main Layout*/
+.site-main { display: grid gap  3rem;}
+
+.section { padding: 3rem 1 rem;}
+.section-title { font: 800 1.75rem/1.2 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0 0 1.25rem; };
+.lead { color: var(--muted); font-size: 1.125rem; }
+.accent { color: var(--primary); }
+
+/* Hero */
+.hero { padding: 4rem 1rem 3rem; background: var(--surface); }
+.hero-inner { max-width: 1200px; margin: 0 auto; display: grid; gap: 1rem; text-align: center; }
+.hero h1 { font: 800 2.25rem/1.1 "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; letter-spacing: .2px; margin: 0; }
+.hero-cta { display: flex; gap: .75rem; justify-content: center; margin-top: .5rem; }
+
+/* Features gird */
+.feature-grid { --cols: 4; display: grid; grid-template-columns: repeat(var(--cols) minmax(0,1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto; }
+.card { background: var(--surface); border: 1px solid black; padding: 1.25rem; border-radius: 12px; }
+.card-title { margin: 0 0 .5rem; font-weight: 700; }
+.card-link  { color: var(--primary); text-decoration: none; font-weight: 600; }
+.card-link:hover {text-decoration: underline; }
+
+/* Services */
+.services-list { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1rem; max-width: 1200px; margin: 0 auto; list-style: none; padding: 0; }
+.services-list li { background: var(--surface); border: 1px solid black; padding: 1.25rem; border-radius: 12px; }
+.services-list h3 { margin: 0 0 .5rem; }
+
+/* About split grid */
+.about-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1.25rem; max-width: 1200px; margin: 0 auto; align-items: start; }
+.about-aside { background: var(--surface); border: 1px solid black; padding: 1rem 1.25rem; border-radius: 12px; color: var(--muted); }
+
+/* Testimonials marquee */
+.testimonial-track { display: grid; gap: 1rem; max-width: 1000px; margin: 0 auto; }
+.quote { margin: 0; background: var(--surface); border: 1px solid black; padding: 1rem 1.25rem; border-radius: 12px; }
+.quote cite { display: block; color: var(--muted); margin-top: .5rem; font-style: normal; }
+
+/* CTA */
+.cta { text-align: center; background: var(--surface); }
+.cta-inner { max-width: 900px; margin: 0 auto; display: grid; gap: .75rem; }
+
+/* Footer */
+.site-footer { padding: 2rem 1rem; color: var(--muted); text-align: center; border-top: 1px solid black; }
+.site-footer a { color: var(--primary); }
